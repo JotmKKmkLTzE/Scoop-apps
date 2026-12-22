@@ -1,16 +1,16 @@
 {
-    "version": "26.11.9",
+    "version": "26.12.22",
     "description": "Xray, Penetrates Everything. Also the best v2ray-core, with XTLS support. Fully compatible configuration.",
     "homepage": "https://github.com/XTLS/Xray-core",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-64.zip",
-            "hash": "sha512:bd0792a946f2d65c3a01d411f85fa4437d2a11b6159da20b754f464545991a3ff07eac4828a92808f8a7a26495dd097cd3de7708688067d6b4955228a17c65a0"
+            "url": "https://github.com/XTLS/Xray-core/releases/download/v26.12.22/Xray-windows-64.zip",
+            "hash": "sha512:479262b39148e847eeef69b53942501f1b30cb2c923af1be36c46e83ba178ae0a4e4de1caf98b106dafcbd2ef0354b40db2c1f2b636b5641e1afc2fb2d42bade"
         },
         "32bit": {
-            "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-32.zip",
-            "hash": "sha512:96238596e282bafbdc4bbbd4a71fa239a8f006ae06a0db24fac99929ec645fa4a0b1374550a139bbf6737653a408e21353dc067d4748ef524678df36b75ccbc2"
+            "url": "https://github.com/XTLS/Xray-core/releases/download/v26.12.22/Xray-windows-32.zip",
+            "hash": "sha512:113892c7f56387f8bde45aba7e3dc8123a4e931af3fb7ab5190c551d7eeb2531dd7301c9bd83c9bca81b4ed0217aa53df4d4e6a7a4e115bd5071faaa0cf26696"
         }
     },
     "pre_install": "if (-not (Test-Path \"$persist_dir\\config.json\")) { New-Item \"$dir\\config.json\" -ItemType file | Out-Null }",
