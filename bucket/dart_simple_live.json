@@ -1,0 +1,30 @@
+{
+    "version": "1.13.4",
+    "description": "简简单单的看直播（SimpleLive续）",
+    "homepage": "https://github.com/June6699/dart_simple_live",
+    "license": {
+        "identifier": "GPL-3.0 license",
+        "url": "https://github.com/June6699/dart_simple_live?tab=License-1-ov-file"
+    },
+    "url": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/SimpleLive-Windows-v1.13.4.zip",
+    "hash": "2CE15378F185EBC250249326074E21367A16BD44E0119C6B13B349ACB6A9D3D0",
+    "installer": {
+        "script": [
+            "ensure \"$persist_dir\" | Out-Null",
+            "New-Item \"$env:APPDATA\\com.xycz\" -ItemType Junction -Target \"$persist_dir\" | Out-Null"
+        ]
+    },
+    "uninstaller": {
+        "script": "Remove-Item \"$env:APPDATA\\com.xycz\" -Recurse -Force -ErrorAction 'SilentlyContinue'"
+    },
+    "shortcuts": [
+        [
+            "simple_live_app.exe",
+            "Simple Live"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/June6699/dart_simple_live/releases/download/v$version/SimpleLive-Windows-v$version.zip"
+    }
+}
